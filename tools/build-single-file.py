@@ -36,9 +36,10 @@ HERO_KEYS = {"forest-fire", "prime-grey-polish", "natural-copper", "devli-green"
              "natural-grey", "atelier-tiles", "texture-fireplace", "copper-polish",
              "star-galaxy", "prime-grey", "prime-grey-bath", "devli-green-leather",
              "devli-green-polish", "packing-crate-open", "packing-crate-strapped",
-             "packing-yard"}
+             "packing-yard", "ember-mist", "feldspar-quarry",
+             "arctic-gold", "crimson-ridge"}
 
-PAGES = ["index.html", "collection.html", "stone.html", "applications.html",
+PAGES = ["index.html", "collection.html", "feldspar.html", "stone.html", "applications.html",
          "finishes.html", "contact.html", "interior.html", "exterior.html",
          "elevation.html", "roofing.html", "pool.html", "wholesale.html", "404.html"]
 
