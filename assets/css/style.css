@@ -629,3 +629,49 @@ button[type=submit][disabled]{opacity:.5;pointer-events:none}
   transition:top .3s var(--ease);
 }
 .skip-link:focus{top:0}
+
+
+/* ---------- 37. FELDSPAR BLOCK SLABS ---------- */
+.launch{
+  align-self:flex-start;display:inline-flex;align-items:center;gap:12px;margin-bottom:clamp(18px,3vh,30px);
+  font-size:13px;color:var(--bone);border:1px solid rgba(239,111,23,.5);border-radius:99px;
+  padding:9px 18px 9px 9px;background:rgba(11,11,12,.5);
+}
+.launch b{font-weight:500;font-size:12px;color:var(--ink);background:var(--sun);border-radius:99px;padding:3px 11px}
+.launch:hover{border-color:var(--sun)}
+.fgrid{row-gap:clamp(36px,5vh,64px)}
+.fpic{position:relative}
+.fcard .fpic .frame{aspect-ratio:4/3}
+.fstate{
+  position:absolute;left:12px;bottom:12px;font-size:12px;color:var(--bone);
+  background:rgba(11,11,12,.78);border-radius:99px;padding:5px 13px;
+}
+.fcap{padding-top:18px}
+.fcap h3{font-family:var(--display);font-weight:300;font-size:clamp(24px,2.2vw,32px);line-height:1.05;letter-spacing:-.02em}
+.fcap .sub{display:block;margin-top:7px;font-size:13px;color:var(--amber)}
+.fcap p{margin-top:12px;color:var(--bone-2);font-size:14.5px;max-width:44ch}
+.fask{display:inline-block;margin-top:14px;font-size:13px;color:var(--sun)}
+.use-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.use-grid h3{font-family:var(--display);font-weight:300;font-size:clamp(22px,2vw,30px);line-height:1.1;letter-spacing:-.02em}
+.use-grid div{border-top:1px solid var(--sun);padding-top:18px}
+.use-grid p{margin-top:10px;color:var(--bone-2);font-size:14.5px}
+@media(max-width:1020px){.use-grid{grid-template-columns:repeat(2,1fr);row-gap:34px}}
+@media(max-width:560px){.use-grid{grid-template-columns:1fr}}
+.fgrid-2 .frame{aspect-ratio:3/2;border-radius:2px}
+.fgrid-2 h3{font-family:var(--display);font-weight:300;font-size:clamp(22px,2vw,30px);margin-top:18px;letter-spacing:-.02em}
+.fgrid-2 p{margin-top:10px;color:var(--bone-2);font-size:14.5px;max-width:46ch}
+/* one more link in the header: tighten it, and switch to the menu sooner */
+@media(max-width:1180px){.nav-links{gap:20px}.nav-links a{letter-spacing:.07em}}
+@media(max-width:1020px){.nav-links{display:none}.burger{display:flex}}
+.hero-slab .l-bg .frame img{filter:brightness(.85)}
+.hero-slab .veil{background:linear-gradient(180deg,rgba(11,11,12,.6),rgba(11,11,12,.12) 35%,rgba(11,11,12,.95))}
+.hero-slab .btn.sun{background:var(--sun);color:var(--ink);font-weight:500}
+.hero-slab .btn.sun:hover{background:var(--bone);border-color:var(--bone)}
+.hero-slab .crumb,.hero-slab .hero-meta p{color:var(--bone)}
+/* the menu icon had zero-width lines, so it was invisible on phones */
+.burger i{width:26px}
+
+.slab-show{display:block;position:relative}
+.slab-show .frame{aspect-ratio:3/2;max-height:86svh;width:100%;border-radius:2px}
+.lot-note{margin:clamp(20px,3vh,32px) 0;padding:16px 20px;border:1px solid rgba(239,111,23,.5);border-radius:2px;font-size:16px;line-height:1.5;color:var(--bone)}
+.lot-note b{font-weight:500;color:var(--sun)}
