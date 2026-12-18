@@ -30,7 +30,8 @@ const ORG = {
   ],
   productRange: [
     "Slate tiles", "Slate slabs", "Slate wall cladding", "Slate flooring tiles",
-    "Slate paving slabs", "Slate roof tiles", "Slate pool coping", "Slate stepping stones"
+    "Slate paving slabs", "Slate roof tiles", "Slate pool coping", "Slate stepping stones",
+    "Feldspar block slabs"
   ]
 };
 
@@ -57,6 +58,12 @@ const PAGE_META = {
     title: "Slate Stone — Sun Gallery",
     description: "Indian slate stone detail: colour, finishes, thickness, formats and applications.",
     keywords: ["black slate tiles", "silver shine slate", "silver grey slate"]
+  },
+  "feldspar.html": {
+    title: "Feldspar Block Slabs | Elevations & Countertops — Sun Gallery",
+    description:
+      "Feldspar Block Slabs from Rajasthan, India: natural stone slabs for architectural elevations, display features, countertops, interiors and exteriors.",
+    keywords: ["feldspar block slabs", "feldspar slabs", "feldspar blocks", "natural stone countertops"]
   },
   "interior.html": {
     title: "Interior Stone | Slate Flooring & Wall Cladding — Sun Gallery",

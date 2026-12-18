@@ -250,8 +250,37 @@ const STONES = [
   }
 ];
 
+/* =========================================================
+   FELDSPAR BLOCK SLABS
+   ---------------------------------------------------------
+   Drives feldspar.html, the launch section on the home page
+   and the stone list in the enquiry form.
+   `image: ""` shows a colour plate marked "Photograph on
+   request" — add a media key when you have your own photo.
+   ========================================================= */
+const FELDSPAR = [
+  { slug: "ember-mist", name: "Ember Mist", shown: "Polished slab", image: "ember-mist",
+    tone: "Mist grey with ember-orange inclusions", palette: ["#A9A4A3", "#C9552F", "#6E4A2A"],
+    note: "Mist grey with ember-orange inclusions, shown here as a finished, polished slab." },
+  { slug: "arctic-gold", name: "Arctic Gold", shown: "Raw block", image: "arctic-gold",
+    tone: "White with golden veins", palette: ["#E9E4DC", "#C79A5B", "#8A8580"],
+    note: "A luminous white feldspar traced with fine golden veins. A natural choice for statement slabs and feature walls." },
+  { slug: "storm-cloud", name: "Storm Cloud", shown: "Raw block", image: "storm-cloud",
+    tone: "Pale grey with charcoal clouds", palette: ["#D5D6DA", "#7C828C", "#3A3E46"],
+    note: "Dramatic charcoal clouds drifting across a pale grey ground. Made for bookmatched walls and contemporary interiors." },
+  { slug: "peach-noir", name: "Peach Noir", shown: "Raw block", image: "peach-noir",
+    tone: "Peach with charcoal clouds", palette: ["#D9AE94", "#8C6A58", "#34322F"],
+    note: "A warm peach ground broken by sweeping clouds of deep charcoal. One slab becomes the centrepiece of a space." },
+  { slug: "crimson-ridge", name: "Crimson Ridge", shown: "Quarry-fresh block", image: "crimson-ridge",
+    tone: "Coral red with silver-grey drifts", palette: ["#A9513C", "#C98466", "#8E8A86"],
+    note: "A deep coral-red feldspar with silver-grey drifts. Warm, bold and unmistakable." },
+  { slug: "glacier-rose", name: "Glacier Rose", shown: "Photograph on request", image: "",
+    tone: "Blue-grey with rose", palette: ["#7F8A99", "#B98A74", "#C9A36A"],
+    note: "Cool glacier-blue grey warmed by drifts of rose and amber. It bridges cool and warm palettes." }
+];
+
 /* Wide shots for the home hero. First is the main plate. */
-const HERO_IMAGES = ["forest-fire", "prime-grey-polish", "natural-copper"];
+const HERO_IMAGES = ["forest-fire", "ember-mist", "natural-copper"];
 
 /* Tall crops used by the scroll-descent effect. Portrait works best. */
 const DESCENT_IMAGES = [

@@ -24,10 +24,11 @@
   var PAGES = [
     { href: "index.html",        label: "Home",         n: "01" },
     { href: "collection.html",   label: "Collection",   n: "02" },
-    { href: "applications.html", label: "Applications", n: "03" },
-    { href: "finishes.html",     label: "Finishes",     n: "04" },
-    { href: "wholesale.html",    label: "Wholesale",    n: "05" },
-    { href: "contact.html",      label: "Enquire",      n: "06" }
+    { href: "feldspar.html",     label: "Feldspar Slabs", n: "03" },
+    { href: "applications.html", label: "Applications", n: "04" },
+    { href: "finishes.html",     label: "Finishes",     n: "05" },
+    { href: "wholesale.html",    label: "Wholesale",    n: "06" },
+    { href: "contact.html",      label: "Enquire",      n: "07" }
   ];
 
   /* Keyword landing pages — linked from the footer and the menu */
@@ -96,7 +97,7 @@
       LOGO +
       '<div class="head-right">' +
         '<nav class="nav-links">' +
-          PAGES.slice(1, 5).map(function (p) {
+          PAGES.slice(1, 6).map(function (p) {
             return '<a href="' + L(p.href) + '"' + (p.href === cur ? ' aria-current="page"' : "") + '>' + p.label + "</a>";
           }).join("") +
         "</nav>" +
@@ -574,6 +575,23 @@
         '<span class="n">' + (i < 9 ? "0" : "") + (i + 1) + "</span>" +
         "<h3>" + f.name + "</h3><p>" + f.note + "</p></div>";
     }).join("");
+  };
+
+  /* -- feldspar block slabs: cards for feldspar.html and the home page -- */
+  R.feldspar = function (host) {
+    if (!host || typeof FELDSPAR === "undefined") return;
+    var limit = parseInt(host.dataset.limit, 10);
+    var list = limit ? FELDSPAR.slice(0, limit) : FELDSPAR;
+    host.innerHTML = list.map(function (b, i) {
+      var pic = b.image
+        ? figure(b.image, b.name + " feldspar, " + b.shown.toLowerCase() + " — " + b.tone, b.palette[0])
+        : '<div class="frame ready plate" style="background:linear-gradient(155deg,' + b.palette.join(",") + ')"></div>';
+      return '<a class="card fcard rv" data-d="' + ((i % 3) + 1) + '" href="' + L("contact.html?stone=" + b.slug) + '">' +
+        '<div class="fpic">' + pic + '<span class="fstate">' + b.shown + "</span></div>" +
+        '<div class="fcap"><div><h3>' + b.name + '</h3><span class="sub">' + b.tone + "</span></div><p>" + b.note + "</p>" +
+        '<span class="fask">Ask about this stone <span class="ar">↗</span></span></div></a>';
+    }).join("");
+    wireImages(host);
   };
 
   /* -- simple chip lists: thickness, edges, export -------------------- */
@@ -1054,7 +1072,12 @@
       sel.innerHTML = '<option value="">Any / not sure yet</option>' +
         STONES.map(function (s) {
           return '<option value="' + s.slug + '"' + (s.slug === pre ? " selected" : "") + ">" + s.name + "</option>";
-        }).join("");
+        }).join("") +
+        (typeof FELDSPAR === "undefined" ? "" :
+          '<optgroup label="Feldspar Block Slabs">' +
+          [{ slug: "feldspar-block-slabs", name: "All Feldspar Block Slabs" }].concat(FELDSPAR).map(function (b) {
+            return '<option value="' + b.slug + '"' + (b.slug === pre ? " selected" : "") + ">" + b.name + "</option>";
+          }).join("") + "</optgroup>");
       if (pre) sel.closest(".field").classList.add("filled");
     }
 
@@ -1179,6 +1202,7 @@
     R.chipList($("#edgeList"), EDGES);
     R.chipList($("#exportList"), EXPORT_DETAILS);
     R.packing($("#packingGrid"));
+    R.feldspar($("#feldsparGrid"));
     R.landing();
     R.detail();
     R.filters();

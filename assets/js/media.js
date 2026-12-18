@@ -147,5 +147,47 @@ const MEDIA = {
   "colour": "#655f59",
   "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoUAAsAPu1kqU2ppaOiMAgBMB2JZQAAUyXbZ0AyBIlf0AAA/U50FTYIOzwc+psWKmCbiXCiiUIz+HMZNY5FqKKeSmNiBiI1H6AAAA==",
   "ar": 1.7778
+ },
+ "ember-mist": {
+  "src": "assets/img/feldspar/ember-mist-800.webp",
+  "srcset": "assets/img/feldspar/ember-mist-400.webp 400w, assets/img/feldspar/ember-mist-800.webp 800w, assets/img/feldspar/ember-mist-1600.webp 1298w",
+  "colour": "#88695e",
+  "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZACw7B3T011/prgAAP6M7f0ELEJsL1+zH2O3NLNLT/a8FZGDRU0iLw34AyRBcbAAAA==",
+  "ar": 1.4885
+ },
+ "arctic-gold": {
+  "src": "assets/img/feldspar/arctic-gold-800.webp",
+  "srcset": "assets/img/feldspar/arctic-gold-400.webp 400w, assets/img/feldspar/arctic-gold-800.webp 800w",
+  "colour": "#636e78",
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoUAA0APu1kqU2ppaQiMAgBMB2JYgCdMoACicpIEQjE0JeOAAD+7MOt9+0g970tKwG4aUk314BHQ2qjciVNMwPcKU3KMNp2YRhbXIUB8KkV2T1FQi8MH0ClpVM1k2uBBIvehx7Oc7WsgPEHUAA=",
+  "ar": 1.5
+ },
+ "storm-cloud": {
+  "src": "assets/img/feldspar/storm-cloud-800.webp",
+  "srcset": "assets/img/feldspar/storm-cloud-400.webp 400w, assets/img/feldspar/storm-cloud-800.webp 800w",
+  "colour": "#595e67",
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZQAAWkctEsCwoKBCBAD+aFKT1NT/bGW8CwSwtoRzEXVocZpLYeUQ7MIeVHlBvt9fZkp9b/4Mtt8FgWYyiAe5kf2AAA==",
+  "ar": 1.5
+ },
+ "peach-noir": {
+  "src": "assets/img/feldspar/peach-noir-800.webp",
+  "srcset": "assets/img/feldspar/peach-noir-400.webp 400w, assets/img/feldspar/peach-noir-800.webp 800w",
+  "colour": "#4d4e49",
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoUAA0APu1iqk4ppaQiMAgBMB2JZQCdACLBxahymGT9qvM+AP7ZWapxu+A1kR+j5mEU4OLbxfA6L+7lKHRSEHJAW/nUNQXznQRr9rLX2yWDwBWlq7sNA9ygAAA=",
+  "ar": 1.5
+ },
+ "crimson-ridge": {
+  "src": "assets/img/feldspar/crimson-ridge-800.webp",
+  "srcset": "assets/img/feldspar/crimson-ridge-400.webp 400w, assets/img/feldspar/crimson-ridge-800.webp 800w",
+  "colour": "#61453c",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwBACdASoSABQAPu1aqE2ppKQiN/VYATAdiUATpmy1/8AejWF8iuM+QdfPOb4gAPel4uVJ7VcJIrZKfNxGnhuELyQx1Gp3MR3SI9N/0af/p4D1isa7mR6ygIyNZYh7P0LYm2YEu2BrDlcg2N9dWAAA",
+  "ar": 0.897
+ },
+ "feldspar-quarry": {
+  "src": "assets/img/feldspar/feldspar-quarry-800.webp",
+  "srcset": "assets/img/feldspar/feldspar-quarry-400.webp 400w, assets/img/feldspar/feldspar-quarry-800.webp 800w",
+  "colour": "#69707a",
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JYwC2yCFrjvkLzjVHhcq3QAD+2CJCtOwsOROYRmB8mIideykyoFIW/gX794maTESDJO7qOhCOKZXb/KwzWgaRV/Sw9XfJPDQAAA==",
+  "ar": 1.5
  }
 };
